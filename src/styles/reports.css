@@ -1,0 +1,39 @@
+.report-photo{margin:26px 0 0;padding:0}
+.report-photo img{display:block;width:100%;height:auto;max-height:min(68vh,680px);object-fit:contain;object-position:center;background:#e7ece3;border:1px solid #fff;border-radius:16px;box-shadow:5px 6px 18px #d7ded4,-5px -5px 18px #fff}
+.report-photo-error{margin:22px 0 0;padding:14px 16px;border:1px solid #e5d7be;border-radius:10px;background:#f3ead9;color:#8d6b35;font-size:12px;line-height:1.6}
+
+.staff-report-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;align-items:start;gap:22px}
+.staff-report-main{display:flex;min-width:0;flex-direction:column;gap:18px}
+.staff-report-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.staff-report-facts>div{display:flex;min-width:0;flex-direction:column;gap:7px;padding:13px;background:#edf0e8;border-radius:10px}
+.staff-report-facts small,.staff-coordinate small{font-size:10px;color:#748076}
+.staff-report-facts b{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.staff-report-description{margin-top:20px;padding-top:18px;border-top:1px solid #d7dfd5}
+.staff-report-description h3{margin:0 0 8px;font:700 16px Manrope}
+.staff-report-description p{margin:0;color:#647267;font-size:13px;line-height:1.8;white-space:pre-wrap}
+.staff-review-panel{position:sticky;top:112px;height:max-content;padding:22px}
+.staff-review-panel h2{font:700 20px Manrope;margin:8px 0 18px}
+.staff-review-panel .report-form{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.staff-report-map .map{height:380px}
+.staff-location-name{margin:0 0 14px;color:#647267;font-size:13px;font-weight:600}
+.staff-coordinate{display:flex;align-items:center;gap:10px;margin-top:14px;color:#477b56}
+.staff-coordinate span{display:flex;flex-direction:column;gap:4px}
+.staff-coordinate b{font-size:12px;color:#26352c}
+
+@media(max-width:800px){
+ .report-photo{margin-top:20px}
+ .report-photo img{max-height:52vh;border-radius:12px}
+}
+
+@media(max-width:1080px){
+ .staff-report-layout{grid-template-columns:minmax(0,1fr)}
+ .staff-review-panel{position:static}
+ .staff-report-map .map{height:340px}
+}
+
+@media(max-width:560px){
+ .staff-report-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .staff-report-facts>div:last-child{grid-column:1/-1}
+ .staff-report-map .map{height:280px}
+ .staff-review-panel{padding:16px}
+}
